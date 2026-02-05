@@ -1,0 +1,94 @@
+    @import "tailwindcss";
+
+    @theme {
+    /* Colores neutros */
+    --color-cream: #FAF8F3;
+    --color-sand: #F5F1E8;
+
+    /* Azul Océano (Principal) */
+    --color-ocean-50: #ECFEFF;
+    --color-ocean-100: #CFFAFE;
+    --color-ocean-200: #A5F3FC;
+    --color-ocean-300: #67E8F9;
+    --color-ocean-400: #22D3EE;
+    --color-ocean-500: #06B6D4;
+    --color-ocean-600: #0891B2;
+    --color-ocean-700: #0E7490;
+    --color-ocean-800: #155E75;
+    --color-ocean-900: #164E63;
+
+    /* Verde Naturaleza */
+    --color-nature-50: #ECFDF5;
+    --color-nature-100: #D1FAE5;
+    --color-nature-200: #A7F3D0;
+    --color-nature-300: #6EE7B7;
+    --color-nature-400: #34D399;
+    --color-nature-500: #10B981;
+    --color-nature-600: #059669;
+    --color-nature-700: #047857;
+    --color-nature-800: #065F46;
+    --color-nature-900: #064E3B;
+
+    /* Naranja Sunset */
+    --color-sunset-50: #FFF7ED;
+    --color-sunset-100: #FFEDD5;
+    --color-sunset-200: #FED7AA;
+    --color-sunset-300: #FDBA74;
+    --color-sunset-400: #FB923C;
+    --color-sunset-500: #F97316;
+    --color-sunset-600: #EA580C;
+    --color-sunset-700: #C2410C;
+    --color-sunset-800: #9A3412;
+    --color-sunset-900: #7C2D12;
+
+    /* Amarillo Sol */
+    --color-sun-50: #FEFCE8;
+    --color-sun-100: #FEF9C3;
+    --color-sun-200: #FEF08A;
+    --color-sun-300: #FDE047;
+    --color-sun-400: #FBBF24;
+    --color-sun-500: #F59E0B;
+    --color-sun-600: #D97706;
+    --color-sun-700: #B45309;
+    --color-sun-800: #92400E;
+    --color-sun-900: #78350F;
+
+    /* Categorías */
+    --color-beach: #14B8A6;
+    --color-adventure: #DC2626;
+    --color-luxury: #D97706;
+    --color-culture: #9333EA;
+
+    /* Animaciones */
+    --animate-fade-in: fade-in 0.3s ease-in-out;
+    --animate-blob: blob 7s infinite;
+
+    @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes blob {
+        0% { transform: translate(0px, 0px) scale(1); }
+        33% { transform: translate(30px, -50px) scale(1.1); }
+        66% { transform: translate(-20px, 20px) scale(0.9); }
+        100% { transform: translate(0px, 0px) scale(1); }
+    }
+    }
+
+    /* Gradientes personalizados */
+    @utility bg-gradient-ocean {
+    background-image: linear-gradient(135deg, #0891B2 0%, #06B6D4 100%);
+    }
+
+    @utility bg-gradient-nature {
+    background-image: linear-gradient(135deg, #059669 0%, #10B981 100%);
+    }
+
+    @utility bg-gradient-sunset {
+    background-image: linear-gradient(135deg, #F97316 0%, #FBBF24 100%);
+    }
+
+    @utility bg-gradient-hero {
+    background-image: linear-gradient(135deg, #0891B2 0%, #10B981 50%, #F97316 100%);
+    }
